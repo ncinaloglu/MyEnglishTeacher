@@ -1,0 +1,10 @@
+{
+  "name": "My English Coach",
+  "short_name": "English Coach",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d111a",
+  "theme_color": "#10131b",
+  "lang": "tr",
+  "description": "Personal US English learning coach"
+}
